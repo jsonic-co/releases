@@ -1,0 +1,23 @@
+{
+  "version": "v25.1.1-2",
+  "notes": "This is a hotfix release fixing bugs with login flow",
+  "pub_date": "2025-03-07T07:52:14.000Z",
+  "platforms": {
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWU5sRVVoQW4xNEpTU1hVU2x2Si92UVhJZ0NXdlN6b0tvSTVwK21iVVhYNGJPdHZrbmxaQmhFL0FBR2oyeUF4ZThQckdjVmlRcnRxVlBjeGtKSG5ZdHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzQxMzMyODg1CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6Ck9NVlpnYUpLVkEwbjBxVXNVaXgyZDFJWFNRSU1uLzFTU1VjNTFBTXd4anA3NWdTMlExNkt3TjJvOEZpK0dJM3EyRERqaHJqbEJpOEJYOFRhbGMvTURBPT0K",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.1.1-2/Jsonic_mac_update_x64.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUo0NVBTMlIrSVNBUWo2ZmRobi9VVGtreGJtRHJiYmQ0L0Q0U2Qwdzk0YXF4UnRNbmJWT3lMWDF0aHMybFNvS0EvS1NyckhJZnBXWGhiL2NkMkNNMHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzQxMzMyOTU4CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6CnZ3SE9rak5sMCtsZiswVC9GZ0U3SGpPZlhmQkdCMWw4MzU5d09mNlprb3U2enRXcGNjazE1MzVwckd2ZFdCcXhCWmwvRUpmS0hQU3VyVm1tYzBUeUJBPT0K",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.1.1-2/Jsonic_mac_update_aarch64.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWVB5OUFlUUNWQk5GTi9udTcwa2Z0bWRoR2Y3MkFQUXk1TnRQV1ZlVlhJQkhUUGwwOFEyZ0N5NWtTZHBqYzJWVEluWWxyaFREdXQwaVFHNGdoUFZaTEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzQxMzMzMzUzCWZpbGU6aG9wcHNjb3RjaF8yNS4xLjEtMl9hbWQ2NC5BcHBJbWFnZS50YXIuZ3oKcWJ1TlZ6QXFBdFpCTXhvMHMrSXpsZlYwRUp3VVYvTWtLUlVLN2xDYnRvMGR2NmhrRkF1N2VwNUJnMzVIZE5wZUdKaXlWQ3BKUDh6MnA4WERubENPQVE9PQo=",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.1.1-2/Jsonic_linux_update_x64.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWU5mVU9jN0JEUmhyMVBsMWYyWlZtc0FDZno4RVBIekMzekpsaXFlODAxK2V6SHpmeHFlbmdqNzFDbmNjNDJEQmp4WEJySFNaalhEczgwZTAzWTQvL1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzQxMzMzODY4CWZpbGU6SG9wcHNjb3RjaF8yNS4xLjEuMl94NjRfZW4tVVMubXNpLnppcApOV3c0V1hFZ0IwaHVuRFlZTGJNR0JKb2FVTG1vTVZxUDhMcWtRaG14TlZHZnJGTW1wWWE5SDJFMzNjOVFjSDJIUVB0UTRJOFVaVFpmenZRb0w4aDJCUT09Cg==",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.1.1-2/Jsonic_win_update_x64.msi.zip"
+    }
+  }
+}

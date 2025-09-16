@@ -1,0 +1,23 @@
+{
+  "version": "v25.8.1-0",
+  "notes": "This is a hotfix release addressing an issue where request deletions incorrectly affected order index computations across collections specific to Self Hosted instances, alongside other improvements. We recommend you update to this release immediately.",
+  "pub_date": "2025-09-02T10:57:45.326Z",
+  "platforms": {
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUhpU0Y1Qm5VRXpGaXJESXpQOEk0R2NPc2dlTzdrVHdjMkFBYlRodnErRkhPSkFmNUVBamE2dEFnc2NiV2gzUFFrTnRkL0FCSnVFcE5mb2RSUXo1d1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2ODA5NjM4CWZpbGU6SG9wcHNjb3RjaF8yNS44LjFfYW1kNjQuQXBwSW1hZ2UKRWVlOHFkNjBRV2IrL2pheU5BUXRwbVdtLzlCYnB2Vjh0K3A4c1hFMnBRS1J2ejhzVTRrcnljNGtucGFiTEd0NDNJcldROWovd01XOEIxM3o0RFl3Q2c9PQo=",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.8.1-0/Jsonic_linux_x64.AppImage"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWURpNEgyOXQ2QW9PZjRzRVQxbTFJT09ENUVjOXAxSUFLV01kUGlsVE5xRzQwRXkvcXE2Y3RZU2Q3RnlqNy82c0hIUC9BM2MrRDIza2luKy9Mbk5ySWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2ODEwNTY5CWZpbGU6SG9wcHNjb3RjaF8yNS44LjFfeDY0X2VuLVVTLm1zaQpsT1Zqa0l1alFhUTF4WEllQ01FY0lZbDYxdGR5NWpUOGRyQnU4RjVZVnFhY3JWaDh1dFpWQmJFaXpLa09aZndYeFRYYzFFK1hSeDNDL2dvbDJ2YlJBQT09Cg==",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.8.1-0/Jsonic_win_x64.msi"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWU1wRitUYStyNUN1VWE2VGZ0V3BoQnVoazFUQy9PRlVYYzJ3bkt3S0RUOXZMaTlYaDdSOTZ4Zkc4TlJuVzJQY0xuNnFyVHE5blNORXM1K3hvUEtDU0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2ODA5NDk0CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6Cm5Fb2pqeGt0WHZ0TUE1bGZlMXNzenJDRzRNZldJdnVpYkNNTzJ4T3E2M1pybVN1aGhjRk9OWFJReVdob3gwMjVzdWMrVWZxYWI3UGlhNERpUk1IeEFBPT0K",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.8.1-0/Jsonic_mac_x64.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUFONHcrVXBTMTdTamU1Zk1yRy9abDRxRDFRMjgyWWJkT2NROTl0RGtUdHNmRFRMdHprVkx6NHFKL2gvZlJBbkRQa0I4RDUrZ09uWlhlUFlnQXhqc3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2ODA5NDA5CWZpbGU6SG9wcHNjb3RjaC5hcHAudGFyLmd6ClZnMkczK0VKMDRHcTNrSmRJWGwwTThkTGNuUm5MTjFkRGN2WFBSeERzU0trNVA5UW83aHZMTjROM3lEeG1UWW5mRG1zSnQ2bnpJRTBKeEMyQ1ZpSkFnPT0K",
+      "url": "https://github.com/jsonic/releases/releases/download/v25.8.1-0/Jsonic_mac_aarch64.tar.gz"
+    }
+  }
+}

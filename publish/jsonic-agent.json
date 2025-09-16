@@ -1,0 +1,23 @@
+{
+  "version": "v0.1.13",
+  "notes": "Internal dependency upgrades for improved stability and security.",
+  "pub_date": "2025-08-28T06:33:13.805Z",
+  "platforms": {
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTWJiSXlkeHZJU28xZVFSN044alp4bWttcVRpUUlyZ0dYdThEZ0RqWTBqN293bnYzbHdmeDdwa3krcVc5Z0NCTFp4Q1g4YUxwN0FGWng1NEhmcjdGOFVQRnk5dktJNHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2MzYxOTA5CWZpbGU6SG9wcHNjb3RjaCBBZ2VudC5hcHAudGFyLmd6CjhEMGRuSEUrN0RsdWxzaE1xcGhhbmQrN254YUllTW1lU2lBcjA5WXAxTDdSV2xZTjZBVEJMMm1zQmhLS3lTdUMwS0FRWGw0ejQ2dHFIZmJMeWsyNkNnPT0K",
+      "url": "https://github.com/jsonic/agent-releases/releases/download/v0.1.13/Jsonic_Agent_mac_update_x64.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTWJiSXlkeHZJU29sYmVlK3lDMmNDa1VEdTlDYzdCWGx0WDBCNytIazhaQWJhSDIraHpWNzJJODFiUkhhT04rei81MVVWTjI3ajdBSE13bkF1RmN2elorZnpKb1QxN3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2MzYyMDAzCWZpbGU6SG9wcHNjb3RjaCBBZ2VudC5hcHAudGFyLmd6CmFpSmZReEtOeFkwMUd4dDdIbjJHV2ZyamVaV0lSVmNMeWZkc3BvbnNSWnhudG10ZFNBdzlENTRLajJ5USs4RFIzWjBUS3IvajVlYXQxcjFYRXREQ0FRPT0K",
+      "url": "https://github.com/jsonic/agent-releases/releases/download/v0.1.13/Jsonic_Agent_mac_update_aarch64.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWVFmRFUrT1NkWUIyS0l4Y01mZWxOOTNPNVFVSldVcUJtRXZnRU11clFRUkN5bEFKVWI4RkZXQzRmV29aVkcyN3cxY2FzYThHZ21PZEIyRmF6eU95NTBteWtYQ1M1UVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2MzYyMjQ1CWZpbGU6SG9wcHNjb3RjaCBBZ2VudF8wLjEuMTNfYW1kNjQuQXBwSW1hZ2UKRVpzMWhCVW8yVEVHN0I0L3RaRWJ6cVBxQWtNN01xcU1YRmxSbmM3c1JQdkNDVFlVV2o1eFB6TWZxblpJMWFsV3huZEV4OFlNZWlPV2N4cS9uelRrREE9PQo=",
+      "url": "https://github.com/jsonic/agent-releases/releases/download/v0.1.13/Jsonic_Agent_linux_x64.AppImage"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTWJiSXlkeHZJU2g3dGFucFZMMFRhTytIWFh1Y0dOMnhQUVUxODBRTkVYd29kbnRxMjRPaHFvaXZJYWlIRzF4RG9yalo2Z2FId2JQd2hZYnVtdEo3M1JkcXN0eTcxckFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzU2MzYyNzU1CWZpbGU6SG9wcHNjb3RjaCBBZ2VudF8wLjEuMTNfeDY0X2VuLVVTLm1zaQppeFZvWTNCK2NqTThsc1l0eTB0eldJZktucktHSzVjL29yMUFyWVRGZG1pcW1aanZYMlp6WkRGMGVRaGc2L2pMNTFtamhjRklrNEJHL0RDU1lzcnVBZz09Cg==",
+      "url": "https://github.com/jsonic/agent-releases/releases/download/v0.1.13/Jsonic_Agent_win_x64.msi"
+    }
+  }
+}
